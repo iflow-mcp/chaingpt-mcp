@@ -1,5 +1,5 @@
 {
-  "name": "chaingpt-mcp",
+  "name": "@iflow-mcp/chaingpt-mcp",
   "version": "0.1.2",
   "description": "Bring ChainGPT Capabilities into your AI Agent. Web3.",
   "main": "build/index.js",
